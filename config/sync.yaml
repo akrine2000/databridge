@@ -1,0 +1,13 @@
+source:
+  type: csv
+  path: ./data/input.csv
+
+destination:
+  type: postgres
+  host: localhost
+  port: 5432
+  db: databridge
+
+batch_size: 1000
+retry_limit: 3
+log_level: INFO
